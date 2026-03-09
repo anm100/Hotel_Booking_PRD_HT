@@ -1,0 +1,30 @@
+{
+  "appTitle": "הזמנות מלון גרנד",
+  "common": {
+    "authError": "לא ניתן להתחבר ל-API"
+  },
+  "search": {
+    "title": "זמינות חדרים",
+    "checkIn": "צ'ק אין",
+    "checkOut": "צ'ק אאוט",
+    "submit": "חיפוש",
+    "available": "זמין",
+    "unavailable": "לא זמין",
+    "bookNow": "הזמן עכשיו",
+    "bookingSuccess": "ההזמנה נוצרה",
+    "dateValidation": "תאריך העזיבה חייב להיות אחרי תאריך ההגעה"
+  },
+  "booking": {
+    "title": "הזמנה",
+    "status": "סטטוס",
+    "total": "סה\"כ",
+    "update": "עדכון",
+    "cancel": "ביטול הזמנה",
+    "notFound": "הזמנה לא נמצאה"
+  },
+  "guest": {
+    "title": "לוח מחוונים לאורח",
+    "empty": "עדיין אין הזמנות",
+    "viewBooking": "צפה בהזמנה"
+  }
+}

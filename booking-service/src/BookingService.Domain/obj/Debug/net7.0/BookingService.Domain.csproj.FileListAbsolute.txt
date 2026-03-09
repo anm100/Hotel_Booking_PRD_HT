@@ -1,0 +1,12 @@
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/bin/Debug/net7.0/BookingService.Domain.deps.json
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/bin/Debug/net7.0/BookingService.Domain.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/bin/Debug/net7.0/BookingService.Domain.pdb
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.csproj.AssemblyReference.cache
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.AssemblyInfoInputs.cache
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.AssemblyInfo.cs
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.csproj.CoreCompileInputs.cache
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/refint/BookingService.Domain.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/BookingService.Domain.pdb
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Domain/obj/Debug/net7.0/ref/BookingService.Domain.dll

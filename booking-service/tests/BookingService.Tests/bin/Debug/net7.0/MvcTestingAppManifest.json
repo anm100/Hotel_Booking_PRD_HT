@@ -1,0 +1,6 @@
+{
+  "BookingService.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/ahmad.mnasra\/Documents\/mydev\/HotelHm\/booking-service\/src\/BookingService.Api",
+  "BookingService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/ahmad.mnasra\/Documents\/mydev\/HotelHm\/booking-service\/src\/BookingService.Application",
+  "BookingService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/ahmad.mnasra\/Documents\/mydev\/HotelHm\/booking-service\/src\/BookingService.Domain",
+  "BookingService.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/ahmad.mnasra\/Documents\/mydev\/HotelHm\/booking-service\/src\/BookingService.Infrastructure"
+}

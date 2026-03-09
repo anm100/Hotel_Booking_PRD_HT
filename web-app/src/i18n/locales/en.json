@@ -1,0 +1,30 @@
+{
+  "appTitle": "Grand Hotel Booking",
+  "common": {
+    "authError": "Unable to authenticate with the API"
+  },
+  "search": {
+    "title": "Room Availability",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "submit": "Search",
+    "available": "Available",
+    "unavailable": "Not available",
+    "bookNow": "Book now",
+    "bookingSuccess": "Booking created",
+    "dateValidation": "Check-out date must be after check-in date"
+  },
+  "booking": {
+    "title": "Booking",
+    "status": "Status",
+    "total": "Total",
+    "update": "Update",
+    "cancel": "Cancel booking",
+    "notFound": "Booking not found"
+  },
+  "guest": {
+    "title": "Guest Dashboard",
+    "empty": "No bookings yet",
+    "viewBooking": "View booking"
+  }
+}

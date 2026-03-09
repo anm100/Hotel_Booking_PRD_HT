@@ -1,0 +1,39 @@
+Summary
+  Generated on: 3/9/2026 - 8:11:56PM
+  Coverage date: 3/9/2026 - 8:11:41PM
+  Parser: Cobertura
+  Assemblies: 4
+  Classes: 13
+  Files: 13
+  Line coverage: 97.8%
+  Covered lines: 408
+  Uncovered lines: 9
+  Coverable lines: 417
+  Total lines: 717
+  Branch coverage: 81.6% (49 of 60)
+  Covered branches: 49
+  Total branches: 60
+  Method coverage: 97.5% (39 of 40)
+  Covered methods: 39
+  Total methods: 40
+
+BookingService.Api                                             94.9%
+  BookingService.Api.Controllers.AuthController               100.0%
+  BookingService.Api.Controllers.BookingsController           100.0%
+  BookingService.Api.Controllers.GuestsController             100.0%
+  BookingService.Api.Controllers.RoomsController              100.0%
+  BookingService.Api.Middleware.ExceptionHandlingMiddleware    82.7%
+  Program                                                      96.3%
+
+BookingService.Application                                    100.0%
+  BookingService.Application.Exceptions.ApiException          100.0%
+
+BookingService.Domain                                               
+
+BookingService.Infrastructure                                  99.6%
+  BookingService.Infrastructure.Auth.MockUserStore            100.0%
+  BookingService.Infrastructure.Persistence.BookingDbContext  100.0%
+  BookingService.Infrastructure.Seed.DataSeeder               100.0%
+  BookingService.Infrastructure.ServiceCollectionExtensions   100.0%
+  BookingService.Infrastructure.Services.AuthService          100.0%
+  BookingService.Infrastructure.Services.BookingService        99.2%

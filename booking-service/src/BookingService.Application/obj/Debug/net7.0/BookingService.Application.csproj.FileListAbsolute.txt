@@ -1,0 +1,15 @@
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/bin/Debug/net7.0/BookingService.Application.deps.json
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/bin/Debug/net7.0/BookingService.Application.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/bin/Debug/net7.0/BookingService.Application.pdb
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/bin/Debug/net7.0/BookingService.Domain.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/bin/Debug/net7.0/BookingService.Domain.pdb
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.csproj.AssemblyReference.cache
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.AssemblyInfoInputs.cache
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.AssemblyInfo.cs
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.csproj.CoreCompileInputs.cache
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.csproj.CopyComplete
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/refint/BookingService.Application.dll
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/BookingService.Application.pdb
+/Users/ahmad.mnasra/Documents/mydev/HotelHm/booking-service/src/BookingService.Application/obj/Debug/net7.0/ref/BookingService.Application.dll
