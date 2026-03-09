@@ -7,8 +7,6 @@ Focused hotel booking platform with clean layered backend and React frontend.
 - Frontend: React + Vite + TypeScript + React Router + i18n (EN/HE RTL)
 - Tests: xUnit integration tests (backend), Vitest (frontend)
 
-> Note: requested ASP.NET 8 plan is implemented with `.NET 7` because this environment ships `.NET SDK 7.0.306`.
-
 ## Monorepo Layout
 - `HotelHm/booking-service`
 - `HotelHm/web-app`
